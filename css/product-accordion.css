@@ -1,0 +1,66 @@
+.product-accordion {
+  max-width: 440px;
+}
+.product-accordion:last-child {
+  border-bottom: 1px solid #cdcdcd;
+}
+.product-accordion__item {
+  border-top: 1px solid #cdcdcd;
+  padding: 15px 0;
+  cursor: pointer;
+}
+
+.product-accordion__summary {
+  position: relative;
+
+  font-size: 15px;
+  list-style: none;
+  font-weight: 700;
+}
+.product-accordion__summary::after {
+  content: "";
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 5px;
+  height: 5px;
+  border-right: 1px solid #000;
+  border-bottom: 1px solid #000;
+  transform: translateY(-50%) rotate(45deg); /* стрелка вниз */
+}
+
+/* при открытом details — стрелка вверх */
+.product-accordion__item[open] .product-accordion__summary::after {
+  transform: translateY(-50%) rotate(-135deg);
+}
+.product-accordion__header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.product-accordion__title {
+}
+.product-accordion__content {
+  margin-top: 30px;
+}
+.product-accordion__content p {
+  margin-bottom: 20px;
+  line-height: 150%;
+}
+.product-accordion__icon svg {
+  color: #000;
+}
+.product-accordion__content ul {
+  list-style: disc;
+  padding-left: 45px;
+}
+
+.product-accordion__content li {
+  line-height: 200%;
+}
+@media (max-width: 768px) {
+  .product-accordion {
+    max-width: 100%;
+  }
+}

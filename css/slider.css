@@ -1,0 +1,108 @@
+.swiper-main img {
+  max-width: 605px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.swiper-thumbs-wrapper {
+  position: relative;
+  max-width: 540px;
+  margin: 0 auto;
+}
+.swiper.swiper-thumbs {
+  margin-top: 30px;
+  max-width: 520px; /* 5 * 95px + gap */
+}
+.swiper.swiper-thumbs .swiper-wrapper {
+}
+.swiper-thumbs .swiper-slide {
+  width: 95px;
+  height: 95px;
+  opacity: 0.5;
+  cursor: pointer;
+}
+.swiper-thumbs-wrapper .swiper-button-next::after,
+.swiper-thumbs-wrapper .swiper-button-prev::after {
+  color: black;
+  font-weight: 600;
+  font-size: 16px;
+}
+.swiper-thumbs-wrapper .swiper-button-next {
+  position: absolute;
+  right: -12px;
+}
+
+.swiper-thumbs-wrapper .swiper-button-prev {
+  left: -12px;
+}
+.swiper-thumbs img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.swiper-thumbs .swiper-slide-thumb-active {
+  border: 2px solid var(--color-bg-primary);
+  border-radius: 10px;
+  opacity: 1;
+}
+.swiper-pagination {
+  display: none;
+  margin-top: 12px;
+  text-align: center;
+}
+
+/*  */
+
+/*  */
+@media (max-width: 768px) {
+  .swiper-pagination {
+    display: block;
+  }
+  .swiper-thumbs-wrapper {
+    height: 0;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* .swiper-thumbs-wrapper {
+    display: none;
+  } */
+
+  /* контейнер пагинации */
+  .swiper-pagination {
+    padding-top: 30px;
+    position: relative;
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+  }
+
+  /* обычные точки */
+  .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    background: #cfcfcf;
+    opacity: 1;
+    border-radius: 50%;
+    transition: all 0.25s ease;
+  }
+
+  /* активная — капсула */
+  .swiper-pagination-bullet-active {
+    width: 18px;
+    height: 6px;
+    background: #000;
+    border-radius: 999px;
+  }
+}
+/* desktop */
+@media (min-width: 769px) {
+  .swiper-pagination {
+    display: none;
+  }
+}

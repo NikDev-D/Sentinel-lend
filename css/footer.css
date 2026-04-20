@@ -1,0 +1,22 @@
+.footer {
+  background-color: var(--color-bg-primary);
+}
+.footer__wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 15px;
+  gap: 15px;
+}
+.footer__pay-info {
+  display: flex;
+  gap: 10px;
+}
+.footer__pay-info img {
+  width: 50px;
+}
+
+.footer__text {
+  color: var(--color-text-muted);
+}

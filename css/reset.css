@@ -1,0 +1,149 @@
+/* ================================
+   MAX RESET / HARD RESET
+   ================================ */
+
+/* Box model */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* HTML / Body */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  line-height: 1;
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove default focus styles */
+:focus,
+:focus-visible {
+  outline: none;
+}
+
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Lists */
+ul,
+ol {
+  list-style: none;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/* Text elements */
+p,
+span,
+small,
+strong,
+em,
+b,
+i {
+  font-size: inherit;
+  font-weight: inherit;
+  font-style: normal;
+}
+
+/* Media */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Forms */
+input,
+button,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  appearance: none;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+}
+
+/* Remove inner focus in Firefox */
+button::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}
+
+/* Textarea */
+textarea {
+  resize: none;
+}
+
+/* Fieldset */
+fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Horizontal rule */
+hr {
+  border: none;
+  height: 1px;
+  background: currentColor;
+}
+
+/* Quotes */
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: "";
+}
+
+/* Hidden */
+[hidden] {
+  display: none !important;
+}
+
+/* Smooth scroll (можно убрать, если нужен JS) */
+html {
+  scroll-behavior: smooth;
+}

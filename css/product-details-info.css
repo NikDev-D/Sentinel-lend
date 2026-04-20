@@ -1,0 +1,95 @@
+.product-details__info {
+  width: 50%;
+}
+.product-details__rating {
+  margin-bottom: 20px;
+}
+.rating {
+  font-size: 18px;
+}
+.rating-text {
+}
+
+.product-details__title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 120%;
+}
+.product-details__price {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.old-price {
+  font-size: 18px;
+  text-decoration: line-through;
+  color: #535353;
+}
+.new-price {
+  font-size: 22px;
+  font-weight: 700;
+}
+.discount-badge {
+  background-color: #d8d8d8;
+  font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 20px;
+}
+.product-details__benefits {
+  line-height: 150%;
+}
+.product-details__benefits li {
+  line-height: 150%;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.product-details__benefits li:first-of-type {
+  margin-top: 20px;
+}
+.product-details__benefits li:last-of-type {
+  margin-bottom: 20px;
+}
+.product-details__benefits li span svg {
+  width: 15px;
+  height: 15px;
+}
+
+.product-details__options {
+  margin-bottom: 30px;
+}
+.product-details__options-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.product-details__options-color {
+  font-weight: 400;
+  font-size: 12px;
+  color: #888888;
+}
+.product-details__options-box {
+  display: flex;
+  gap: 10px;
+}
+.product-details__options-item {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.product-details__options-item.active-option {
+  border: 2px solid #000;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.product-details__options-item img {
+  width: 100%;
+  border-radius: 50%;
+}

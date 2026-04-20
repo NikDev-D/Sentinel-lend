@@ -1,0 +1,44 @@
+.product-details {
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  padding-bottom: 50px;
+}
+
+.product-details__gallery {
+  width: 50%;
+  position: relative;
+}
+.review {
+  margin-top: 50px;
+  display: flex;
+  gap: 20px;
+}
+.review__ava {
+  width: 62px;
+  height: 62px;
+  min-width: 62px;
+  min-height: 62px;
+}
+
+.review__ava img {
+  width: 100%;
+  border-radius: 50px;
+}
+.review__text {
+  max-width: 418px;
+  line-height: 150%;
+}
+@media (max-width: 768px) {
+  .product-details {
+    flex-direction: column;
+    align-items: center;
+  }
+  .product-details__gallery {
+    width: 100%;
+  }
+  .product-details__info {
+    min-width: 100%;
+  }
+}

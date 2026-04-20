@@ -1,0 +1,1433 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="shortcut icon" href="images/FAVI2.png" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="css/index1.css" />
+    <title data-translate="title"></title>
+    <script src="./js/validation.js" defer></script>
+  </head>
+
+  <body>
+    <div id="loader">
+      <div class="spinner"></div>
+    </div>
+    <script>
+      window.countryCode = "us"; // передаем значение страны
+    </script>
+    <header class="header">
+      <div class="header__top container">
+        <p class="header__text" data-translate="header-text"></p>
+      </div>
+
+      <div class="header__bottom container">
+        <div class="header__btn-burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <nav class="header__nav">
+          <div class="header__logo"><img class="back-to-main" src="images/logo.png" alt="" /></div>
+          <a href="#scrollhere" class="header__nav-link back-to-main" data-translate="header-nav-home"></a>
+          <a href="#scrollhere" class="header__nav-link back-to-main" data-translate="header-nav-shop"></a>
+          <a href="#scrollhere" class="header__nav-link back-to-main" data-translate="header-nav-about"></a>
+          <a href="#scrollhere" class="header__nav-link back-to-main" data-translate="header-nav-contact"></a>
+        </nav>
+
+        <div class="header__auth">
+          <a href="#scrollhere" class="header__auth-link header__auth-link--login">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+              focusable="false"
+              class="icon icon-account"
+              fill="none"
+              viewBox="0 0 18 19">
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M6 4.5a3 3 0 116 0 3 3 0 01-6 0zm3-4a4 4 0 100 8 4 4 0 000-8zm5.58 12.15c1.12.82 1.83 2.24 1.91 4.85H1.51c.08-2.6.79-4.03 1.9-4.85C4.66 11.75 6.5 11.5 9 11.5s4.35.26 5.58 1.15zM9 10.5c-2.5 0-4.65.24-6.17 1.35C1.27 12.98.5 14.93.5 18v.5h17V18c0-3.07-.77-5.02-2.33-6.15-1.52-1.1-3.67-1.35-6.17-1.35z"
+                fill="currentColor"></path>
+            </svg>
+          </a>
+          <a href="#scrollhere" class="header__auth-link header__auth-link--register">
+            <svg
+              class="icon icon-cart"
+              aria-hidden="true"
+              focusable="false"
+              role="presentation"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 40 40"
+              fill="none">
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M20.5 6.5a4.75 4.75 0 00-4.75 4.75v.56h-3.16l-.77 11.6a5 5 0 004.99 5.34h7.38a5 5 0 004.99-5.33l-.77-11.6h-3.16v-.57A4.75 4.75 0 0020.5 6.5zm3.75 5.31v-.56a3.75 3.75 0 10-7.5 0v.56h7.5zm-7.5 1h7.5v.56a3.75 3.75 0 11-7.5 0v-.56zm-1 0v.56a4.75 4.75 0 109.5 0v-.56h2.22l.71 10.67a4 4 0 01-3.99 4.27h-7.38a4 4 0 01-4-4.27l.72-10.67h2.22z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+    <div class="wrapper">
+      <section class="product-details container">
+        <div class="product-details__gallery">
+          <div class="swiper swiper-main">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img src="images/slider/s-1.webp" alt="" /></div>
+              <div class="swiper-slide"><img src="images/slider/s-2.webp" alt="" /></div>
+              <div class="swiper-slide"><img src="images/slider/s-3.webp" alt="" /></div>
+              <div class="swiper-slide"><img src="images/slider/s-4.jpg" alt="" /></div>
+              <div class="swiper-slide"><img src="images/slider/s-5.jpg" alt="" /></div>
+              <div class="swiper-slide"><img src="images/slider/s-6.jpg" alt="" /></div>
+              <div class="swiper-slide"><img src="images/slider/s-7.jpg" alt="" /></div>
+              <div class="swiper-slide"><img src="images/slider/s-8.jpg" alt="" /></div>
+              <div class="swiper-slide"><img src="images/slider/s-9.jpg" alt="" /></div>
+              <div class="swiper-slide"><img src="images/slider/s-10.jpg" alt="" /></div>
+              <div class="swiper-slide"><img src="images/slider/s-11.jpg" alt="" /></div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+
+          <!-- THUMBS -->
+          <div class="swiper-thumbs-wrapper">
+            <div class="swiper swiper-thumbs">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="images/slider/s-1.webp" alt="" /></div>
+                <div class="swiper-slide"><img src="images/slider/s-2.webp" alt="" /></div>
+                <div class="swiper-slide"><img src="images/slider/s-3.webp" alt="" /></div>
+                <div class="swiper-slide"><img src="images/slider/s-4.jpg" alt="" /></div>
+                <div class="swiper-slide"><img src="images/slider/s-5.jpg" alt="" /></div>
+                <div class="swiper-slide"><img src="images/slider/s-6.jpg" alt="" /></div>
+                <div class="swiper-slide"><img src="images/slider/s-7.jpg" alt="" /></div>
+                <div class="swiper-slide"><img src="images/slider/s-8.jpg" alt="" /></div>
+                <div class="swiper-slide"><img src="images/slider/s-9.jpg" alt="" /></div>
+                <div class="swiper-slide"><img src="images/slider/s-10.jpg" alt="" /></div>
+                <div class="swiper-slide"><img src="images/slider/s-11.jpg" alt="" /></div>
+              </div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+          <div class="review">
+            <div class="review__ava"><img src="images/ava.jpg" alt="" /></div>
+
+            <p class="review__text">
+              <span data-translate="review-text-1"></span>
+              <span class="text-bold" data-translate="review-author-1"></span>
+            </p>
+          </div>
+        </div>
+
+        <div class="product-details__info">
+          <div class="product-details__rating">
+            <span class="rating">★★★★★</span>
+            <span class="rating-text" data-translate="rating-text"></span>
+          </div>
+          <h1 id="scrollhere" class="product-details__title" data-translate="product-details-title"></h1>
+          <div class="product-details__price">
+            <span data-translate="old-price" class="old-price"></span>
+            <span data-translate="new-price" class="new-price"></span>
+            <span class="discount-badge" data-translate="discount-badge-save"></span>
+          </div>
+          <ul class="product-details__benefits">
+            <p data-translate="product-benefits-intro"></p>
+            <li>
+              <span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="2" />
+                  <path
+                    d="M7 12.5L10.5 16L17 9"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span data-translate="product-benefit-1"></span>
+            </li>
+
+            <li>
+              <span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="2" />
+                  <path
+                    d="M7 12.5L10.5 16L17 9"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span data-translate="product-benefit-2"></span>
+            </li>
+
+            <li>
+              <span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="2" />
+                  <path
+                    d="M7 12.5L10.5 16L17 9"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span data-translate="product-benefit-3"></span>
+            </li>
+          </ul>
+
+          <div class="product-details__options">
+            <p class="product-details__options-title">
+              <span data-translate="product-details-options-title"></span>
+
+              <span class="product-details__options-color">Black</span>
+            </p>
+
+            <div class="product-details__options-box">
+              <div class="product-details__options-item active-option" data-color="Black" data-slide="0">
+                <img src="images/options/option-1.webp" alt="" />
+              </div>
+              <div class="product-details__options-item" data-color="Brown" data-slide="3">
+                <img src="images/options/option-2.webp" alt="" />
+              </div>
+              <div class="product-details__options-item" data-color="Olive" data-slide="7">
+                <img src="images/options/option-3.webp" alt="" />
+              </div>
+            </div>
+          </div>
+
+          <div class="bundle">
+            <div class="bundle__header">
+              <span class="bundle__title" data-translate="bundle-title"></span>
+            </div>
+            <div class="bundle__option-wrapper">
+              <div class="bundle__option">
+                <div class="bundle__main">
+                  <span class="bundle__radio"></span>
+                  <span class="bundle__price-each" data-translate="bundle-price-each"></span>
+                </div>
+                <div class="bundle__prices">
+                  <span data-translate="new-price" class="bundle__price">$9.99</span>
+                  <span data-translate="old-price" class="bundle__price-old">$89</span>
+                </div>
+              </div>
+
+              <!-- открытое состояние -->
+              <div class="bundle__details">
+                <div class="bundle__row">
+                  <span class="bundle__label" data-translate="bundle-label-color"></span>
+                  <div class="bundle__select">
+                    <img class="bundle__icon" src="images/options/option-1.webp" alt="" />
+                    <select class="bundle__dropdown">
+                      <option>Black</option>
+                      <option>Brown</option>
+                      <option>Olive</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta">
+            <button class="cta__button" type="button">
+              <span class="cta__button-icon" aria-hidden="true">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true">
+                  <rect x="5" y="10" width="14" height="10" rx="2" stroke="#fff" stroke-width="2" />
+                  <path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="#fff" stroke-width="2" />
+                </svg>
+              </span>
+              <span class="cta__button-text" data-translate="cta-button-text"></span>
+            </button>
+
+            <p class="cta__note">
+              <span class="cta__note-text" data-translate="cta-note-text"></span>
+            </p>
+
+            <div class="cta__social-proof">
+              <div class="cta__avatars" aria-hidden="true">
+                <img class="cta__avatar" src="images/reves.webp" />
+              </div>
+              <p class="cta__social-text" data-translate="cta-social-text"></p>
+            </div>
+            <div class="cta__benefits">
+              <div class="cta__benefit">
+                <img class="cta__benefit-icon" aria-hidden="true" src="images/benefit-icon-1.webp" />
+                <span class="cta__benefit-text text-bold" data-translate="cta-benefit-fast-shipping"></span>
+              </div>
+              <div class="cta__benefit">
+                <img class="cta__benefit-icon" aria-hidden="true" src="images/benefit-icon-2.webp" />
+                <span class="cta__benefit-text text-bold" data-translate="cta-benefit-30-day-trial"></span>
+              </div>
+              <div class="cta__benefit">
+                <img class="cta__benefit-icon" aria-hidden="true" src="images/benefit-icon-3.webp" />
+                <span class="cta__benefit-text text-bold" data-translate="cta-benefit-easy-returns"></span>
+              </div>
+            </div>
+
+            <div class="cta__payments" aria-label="Payment methods">
+              <img class="cta__payment" src="images/visa.svg" alt="American Express" />
+              <img class="cta__payment" src="images/master.svg" alt="Apple Pay" />
+            </div>
+          </div>
+          <div class="product-accordion">
+            <details class="product-accordion__item">
+              <summary class="product-accordion__summary">
+                <div class="product-accordion__header">
+                  <span class="product-accordion__icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path
+                        d="M12 3l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.8 6.2 20.9l1.1-6.5L2.6 9.8l6.5-.9L12 3z"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        fill="none" />
+                    </svg>
+                  </span>
+                  <h2 class="product-accordion__title" data-translate="product-accordion-title-details"></h2>
+                </div>
+              </summary>
+              <div class="product-accordion__content">
+                <ul>
+                  <li data-translate="product-details-item-1"></li>
+                  <li data-translate="product-details-item-2"></li>
+                  <li data-translate="product-details-item-3"></li>
+                  <li data-translate="product-details-item-4"></li>
+                  <li data-translate="product-details-item-5"></li>
+                  <li data-translate="product-details-item-6"></li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="product-accordion__item">
+              <summary class="product-accordion__summary">
+                <div class="product-accordion__header">
+                  <span class="product-accordion__icon">
+                    <svg
+                      class="icon icon-accordion color-foreground-text"
+                      aria-hidden="true"
+                      focusable="false"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 20 20">
+                      <path
+                        d="M18.9836 5.32852L14.6715 1.01638L1.01638 14.6715L5.32852 18.9836L18.9836 5.32852ZM15.3902 0.297691C14.9933 -0.0992303 14.3497 -0.0992303 13.9528 0.297691L0.297691 13.9528C-0.0992301 14.3497 -0.0992305 14.9932 0.297691 15.3902L4.60983 19.7023C5.00675 20.0992 5.65029 20.0992 6.04721 19.7023L19.7023 6.04721C20.0992 5.65029 20.0992 5.00675 19.7023 4.60983L15.3902 0.297691Z"
+                        fill-rule="evenodd"></path>
+                      <path
+                        d="M11.7863 2.67056C11.9848 2.4721 12.3065 2.4721 12.505 2.67056L14.4237 4.58927C14.6222 4.78774 14.6222 5.1095 14.4237 5.30796C14.2252 5.50642 13.9035 5.50642 13.705 5.30796L11.7863 3.38925C11.5878 3.19079 11.5878 2.86902 11.7863 2.67056Z"></path>
+                      <path
+                        d="M8.93891 5.36331C9.13737 5.16485 9.45914 5.16485 9.6576 5.36331L11.5763 7.28202C11.7748 7.48048 11.7748 7.80225 11.5763 8.00071C11.3779 8.19917 11.0561 8.19917 10.8576 8.00071L8.93891 6.082C8.74045 5.88354 8.74045 5.56177 8.93891 5.36331Z"></path>
+                      <path
+                        d="M6.24307 8.20742C6.44153 8.00896 6.76329 8.00896 6.96175 8.20742L8.88047 10.1261C9.07893 10.3246 9.07893 10.6464 8.88047 10.8448C8.68201 11.0433 8.36024 11.0433 8.16178 10.8448L6.24307 8.92611C6.0446 8.72765 6.0446 8.40588 6.24307 8.20742Z"></path>
+                      <path
+                        d="M3.37296 10.8776C3.57142 10.6791 3.89319 10.6791 4.09165 10.8776L6.01036 12.7963C6.20882 12.9948 6.20882 13.3165 6.01036 13.515C5.8119 13.7134 5.49013 13.7134 5.29167 13.515L3.37296 11.5963C3.1745 11.3978 3.1745 11.076 3.37296 10.8776Z"></path>
+                    </svg>
+                  </span>
+                  <h2 class="product-accordion__title" data-translate="product-accordion-title-sizing"></h2>
+                </div>
+              </summary>
+              <div class="product-accordion__content">
+                <ul>
+                  <li data-translate="product-sizing-item-1"></li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="product-accordion__item">
+              <summary class="product-accordion__summary">
+                <div class="product-accordion__header">
+                  <span class="product-accordion__icon">
+                    <svg
+                      class="icon icon-accordion color-foreground-text"
+                      aria-hidden="true"
+                      focusable="false"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 20 20">
+                      <path
+                        d="M11.571 1.05882C11.571 0.750194 11.8198 0.5 12.1266 0.5H13.4572C17.0692 0.5 20 3.45304 20 7.08924C20 10.7255 17.0692 13.6785 13.4572 13.6785L1.89992 13.7105L1.30855 13.1197L1.89992 12.5484L13.4572 12.5608C16.4541 12.5608 18.8889 10.1096 18.8889 7.08924C18.8889 4.06891 16.4541 1.61765 13.4572 1.61765H12.1266C11.8198 1.61765 11.571 1.36745 11.571 1.05882Z"></path>
+                      <path
+                        d="M6.00311 7.00677C6.22317 6.7917 6.57489 6.79679 6.78871 7.01815C7.00252 7.2395 6.99746 7.59329 6.7774 7.80836L6.00311 7.00677ZM1.30855 13.1197L6.73968 18.5463C6.9565 18.7647 6.95627 19.1185 6.73917 19.3366C6.52207 19.5547 6.17031 19.5544 5.9535 19.3361L0.162462 13.5034C0.0572388 13.3974 -0.00128425 13.2533 2.13868e-05 13.1036C0.00132703 12.9538 0.0623521 12.8108 0.169407 12.7067C0.3269 12.5535 1.78474 11.1291 3.20439 9.74186L6.00311 7.00677L6.7774 7.80836L3.97862 10.5435C2.95441 11.5444 1.8705 12.5709 1.30855 13.1197Z"></path>
+                    </svg>
+                  </span>
+                  <h2 class="product-accordion__title" data-translate="product-accordion-title-guarantee"></h2>
+                </div>
+              </summary>
+              <div class="product-accordion__content">
+                <ul>
+                  <span data-translate="product-guarantee-intro"></span>
+                  <li data-translate="product-guarantee-item-1"></li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="product-accordion__item">
+              <summary class="product-accordion__summary">
+                <div class="product-accordion__header">
+                  <svg
+                    class="icon icon-accordion color-foreground-text"
+                    aria-hidden="true"
+                    focusable="false"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20">
+                    <path
+                      d="M0 3.75156C0 3.47454 0.224196 3.24997 0.500755 3.24997H10.647C10.9235 3.24997 11.1477 3.47454 11.1477 3.75156V5.07505V5.63362V6.10938V13.6616C10.9427 14.0067 10.8813 14.1101 10.5516 14.6648L7.22339 14.6646V13.6614H10.1462V4.25316H1.00151V13.6614H2.6842V14.6646H0.500755C0.224196 14.6646 0 14.44 0 14.163V3.75156Z"></path>
+                    <path
+                      d="M18.9985 8.08376L11.1477 6.10938V5.07505L19.6212 7.20603C19.8439 7.26203 20 7.46255 20 7.69253V14.1631C20 14.4401 19.7758 14.6647 19.4992 14.6647H17.3071V13.6615H18.9985V8.08376ZM11.1477 13.6616L13.3442 13.6615L13.3443 14.6647L10.5516 14.6648L11.1477 13.6616Z"></path>
+                    <path
+                      d="M7.71269 14.1854C7.71269 15.6018 6.56643 16.75 5.15245 16.75C3.73847 16.75 2.59221 15.6018 2.59221 14.1854C2.59221 12.7691 3.73847 11.6209 5.15245 11.6209C6.56643 11.6209 7.71269 12.7691 7.71269 14.1854ZM5.15245 15.7468C6.01331 15.7468 6.71118 15.0478 6.71118 14.1854C6.71118 13.3231 6.01331 12.6241 5.15245 12.6241C4.29159 12.6241 3.59372 13.3231 3.59372 14.1854C3.59372 15.0478 4.29159 15.7468 5.15245 15.7468Z"></path>
+                    <path
+                      d="M17.5196 14.1854C17.5196 15.6018 16.3733 16.75 14.9593 16.75C13.5454 16.75 12.3991 15.6018 12.3991 14.1854C12.3991 12.7691 13.5454 11.6209 14.9593 11.6209C16.3733 11.6209 17.5196 12.7691 17.5196 14.1854ZM14.9593 15.7468C15.8202 15.7468 16.5181 15.0478 16.5181 14.1854C16.5181 13.3231 15.8202 12.6241 14.9593 12.6241C14.0985 12.6241 13.4006 13.3231 13.4006 14.1854C13.4006 15.0478 14.0985 15.7468 14.9593 15.7468Z"></path>
+                  </svg>
+                  <h2 class="product-accordion__title" data-translate="product-accordion-title-shipping"></h2>
+                </div>
+              </summary>
+              <div class="product-accordion__content">
+                <h3 class="text-bold" data-translate="shipping-info-heading"></h3>
+
+                <div class="product-accordion__content">
+                  <p data-translate="shipping-info-p1"></p>
+
+                  <p data-translate="shipping-info-p2"></p>
+
+                  <p data-translate="shipping-info-p3"></p>
+
+                  <h3 class="text-bold" data-translate="shipping-times-heading"></h3>
+
+                  <p data-translate="shipping-time-us-ca"></p>
+                  <p data-translate="shipping-time-uk-eu"></p>
+                  <p data-translate="shipping-time-au"></p>
+                  <p data-translate="shipping-time-row"></p>
+                </div>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="product-problem">
+        <div class="product-problem__wrapper container">
+          <h2 class="product-problem__title" data-translate="product-problem-title"></h2>
+
+          <p class="product-problem__text" data-translate="product-problem-text"></p>
+
+          <p class="product-problem__solution" data-translate="product-problem-solution"></p>
+        </div>
+      </section>
+      <section class="product-benefits">
+        <div class="product-benefits__item">
+          <div class="product-benefits__media">
+            <img src="images/benefit-img-1.webp" alt="" />
+          </div>
+          <div class="product-benefits__content">
+            <h2 class="product-benefits__title" data-translate="product-benefits-title-1"></h2>
+            <p class="product-benefits__text" data-translate="product-benefits-text-1"></p>
+          </div>
+        </div>
+
+        <div class="product-benefits__item product-benefits__item--reverse">
+          <div class="product-benefits__media">
+            <img src="images/benefit-img-2.webp" alt="" />
+          </div>
+          <div class="product-benefits__content">
+            <h2 class="product-benefits__title" data-translate="product-benefits-title-2"></h2>
+
+            <p class="product-benefits__text" data-translate="product-benefits-text-2-1"></p>
+            <p class="product-benefits__text" data-translate="product-benefits-text-2-2"></p>
+            <p class="product-benefits__text" data-translate="product-benefits-text-2-3"></p>
+          </div>
+        </div>
+
+        <div class="product-benefits__item">
+          <div class="product-benefits__media">
+            <img src="images/benefit-img-3.webp" alt="" />
+          </div>
+          <div class="product-benefits__content">
+            <h2 class="product-benefits__title" data-translate="product-benefits-title-3"></h2>
+            <p class="product-benefits__text" data-translate="product-benefits-text-3"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonial">
+        <div class="testimonial__card">
+          <div class="testimonial__avatar">
+            <img class="testimonial__avatar-img" src="images/testimonial-img.avif" alt="" />
+          </div>
+
+          <div class="testimonial__rating" aria-hidden="true">
+            <span class="testimonial__star">★</span>
+            <span class="testimonial__star">★</span>
+            <span class="testimonial__star">★</span>
+            <span class="testimonial__star">★</span>
+            <span class="testimonial__star">★</span>
+          </div>
+
+          <p class="testimonial__text" data-translate="testimonial-text-1"></p>
+          <p class="testimonial__author" data-translate="testimonial-author-1"></p>
+        </div>
+      </section>
+      <section class="product-highlights container">
+        <h2 class="product-highlights__title" data-translate="product-highlights-title"></h2>
+
+        <div class="product-highlights__wrapper">
+          <div class="product-highlights__item">
+            <div class="product-highlights__icon">
+              <img src="images/product-highlights-icon-1.webp" alt="" />
+            </div>
+            <p class="product-highlights__text" data-translate="product-highlights-item-1"></p>
+          </div>
+
+          <div class="product-highlights__item">
+            <div class="product-highlights__icon">
+              <img src="images/product-highlights-icon-2.png" alt="" />
+            </div>
+            <p class="product-highlights__text" data-translate="product-highlights-item-2"></p>
+          </div>
+
+          <div class="product-highlights__item">
+            <div class="product-highlights__icon">
+              <img src="images/product-highlights-icon-3.png" alt="" />
+            </div>
+            <p class="product-highlights__text" data-translate="product-highlights-item-3"></p>
+          </div>
+
+          <div class="product-highlights__item">
+            <div class="product-highlights__icon">
+              <img src="images/product-highlights-icon-4.webp" alt="" />
+            </div>
+            <p class="product-highlights__text" data-translate="product-highlights-item-4"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="comments container">
+        <div class="comments__wrap">
+          <div class="comments__header">
+            <div class="comments__title">
+              <h2 class="comments__heading" data-translate="comments-heading"></h2>
+              <p class="comments__subtitle" data-translate="comments-subtitle"></p>
+            </div>
+
+            <div class="comments__summary">
+              <div class="comments__summary-left">
+                <div class="comments__stars">
+                  <svg viewBox="0 0 20 20">
+                    <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                  </svg>
+                  <svg viewBox="0 0 20 20">
+                    <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                  </svg>
+                  <svg viewBox="0 0 20 20">
+                    <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                  </svg>
+                  <svg viewBox="0 0 20 20">
+                    <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                  </svg>
+                  <svg viewBox="0 0 20 20">
+                    <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                  </svg>
+                </div>
+
+                <div class="comments__summary-text">
+                  <span class="comments__rating" data-translate="comments-rating-text"></span>
+                  <span class="comments__count" data-translate="comments-count-text"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="comments__list">
+            <!-- MARK D -->
+            <article class="comments__card">
+              <div class="comments__card-head">
+                <div class="comments__avatar">M</div>
+
+                <div class="comments__meta">
+                  <div class="comments__meta-top">
+                    <span class="comments__name" data-translate="comments-name-1"></span>
+                    <span class="comments__dot">•</span>
+                    <span class="comments__loc" data-translate="comments-location-1"></span>
+                    <span class="comments__badge" data-translate="comments-badge-verified"></span>
+                  </div>
+
+                  <div class="comments__stars">
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <h4 class="comments__review-title" data-translate="comments-review-title-1"></h4>
+
+              <div class="comments__body">
+                <p data-translate="comments-review-text-1"></p>
+                <br />
+                <img src="./images/live-photo/live-foto-1.webp" class="live-photo" />
+              </div>
+            </article>
+
+            <!-- Tony "Big T" Russo -->
+            <article class="comments__card">
+              <div class="comments__card-head">
+                <!-- аватар НЕ переводим -->
+                <div class="comments__avatar">T</div>
+
+                <div class="comments__meta">
+                  <div class="comments__meta-top">
+                    <span class="comments__name" data-translate="comments-name-2"></span>
+                    <span class="comments__dot">•</span>
+                    <span class="comments__loc" data-translate="comments-location-2"></span>
+                    <span class="comments__badge" data-translate="comments-badge-verified"></span>
+                  </div>
+
+                  <div class="comments__stars">
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <h4 class="comments__review-title" data-translate="comments-review-title-2"></h4>
+
+              <div class="comments__body">
+                <p data-translate="comments-review-text-2"></p>
+                <br />
+                <img src="./images/live-photo/live-foto-2.webp" class="live-photo" />
+              </div>
+            </article>
+
+            <!-- Marcus J. -->
+            <article class="comments__card">
+              <div class="comments__card-head">
+                <!-- аватар НЕ переводим -->
+                <div class="comments__avatar">M</div>
+
+                <div class="comments__meta">
+                  <div class="comments__meta-top">
+                    <span class="comments__name" data-translate="comments-name-3"></span>
+                    <span class="comments__dot">•</span>
+                    <span class="comments__loc" data-translate="comments-location-3"></span>
+                    <span class="comments__badge" data-translate="comments-badge-verified"></span>
+                  </div>
+
+                  <div class="comments__stars">
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <h4 class="comments__review-title" data-translate="comments-review-title-3"></h4>
+
+              <div class="comments__body">
+                <p data-translate="comments-review-text-3"></p>
+                <br />
+                <img src="./images/live-photo/live-foto-3.webp" class="live-photo" />
+              </div>
+            </article>
+
+            <!-- Sarah Jenkins -->
+            <article class="comments__card">
+              <div class="comments__card-head">
+                <!-- аватар НЕ переводим -->
+                <div class="comments__avatar">S</div>
+
+                <div class="comments__meta">
+                  <div class="comments__meta-top">
+                    <span class="comments__name" data-translate="comments-name-4"></span>
+                    <span class="comments__dot">•</span>
+                    <span class="comments__loc" data-translate="comments-location-4"></span>
+                    <span class="comments__badge" data-translate="comments-badge-verified"></span>
+                  </div>
+
+                  <div class="comments__stars">
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <h4 class="comments__review-title" data-translate="comments-review-title-4"></h4>
+
+              <div class="comments__body">
+                <p data-translate="comments-review-text-4"></p>
+                <br />
+                <img src="./images/live-photo/live-foto-4.webp" class="live-photo" />
+              </div>
+            </article>
+
+            <!-- David H. -->
+            <article class="comments__card">
+              <div class="comments__card-head">
+                <!-- аватар НЕ переводим -->
+                <div class="comments__avatar">D</div>
+
+                <div class="comments__meta">
+                  <div class="comments__meta-top">
+                    <span class="comments__name" data-translate="comments-name-5"></span>
+                    <span class="comments__dot">•</span>
+                    <span class="comments__loc" data-translate="comments-location-5"></span>
+                    <span class="comments__badge" data-translate="comments-badge-verified"></span>
+                  </div>
+
+                  <div class="comments__stars">
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <h4 class="comments__review-title" data-translate="comments-review-title-5"></h4>
+
+              <div class="comments__body">
+                <p data-translate="comments-review-text-5"></p>
+                <br />
+                <img src="./images/live-photo/live-foto-5.webp" class="live-photo" />
+              </div>
+            </article>
+
+            <!-- K. Washington -->
+            <article class="comments__card comments__card--hidden">
+              <div class="comments__card-head">
+                <!-- аватар НЕ переводим -->
+                <div class="comments__avatar">K</div>
+
+                <div class="comments__meta">
+                  <div class="comments__meta-top">
+                    <span class="comments__name" data-translate="comments-name-6"></span>
+                    <span class="comments__dot">•</span>
+                    <span class="comments__loc" data-translate="comments-location-6"></span>
+                    <span class="comments__badge" data-translate="comments-badge-verified"></span>
+                  </div>
+
+                  <div class="comments__stars">
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <h4 class="comments__review-title" data-translate="comments-review-title-6"></h4>
+
+              <div class="comments__body">
+                <p data-translate="comments-review-text-6"></p>
+                <br />
+                <img src="./images/live-photo/live-foto-6.webp" class="live-photo" />
+              </div>
+            </article>
+
+            <!-- Jason M. -->
+            <article class="comments__card comments__card--hidden">
+              <div class="comments__card-head">
+                <!-- аватар НЕ переводим -->
+                <div class="comments__avatar">J</div>
+
+                <div class="comments__meta">
+                  <div class="comments__meta-top">
+                    <span class="comments__name" data-translate="comments-name-7"></span>
+                    <span class="comments__dot">•</span>
+                    <span class="comments__loc" data-translate="comments-location-7"></span>
+                    <span class="comments__badge" data-translate="comments-badge-verified"></span>
+                  </div>
+
+                  <div class="comments__stars">
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <h4 class="comments__review-title" data-translate="comments-review-title-7"></h4>
+
+              <div class="comments__body">
+                <p data-translate="comments-review-text-7"></p>
+                <br />
+                <img src="./images/live-photo/live-foto-7.webp" class="live-photo" />
+              </div>
+            </article>
+
+            <!-- R. Stone -->
+            <article class="comments__card comments__card--hidden">
+              <div class="comments__card-head">
+                <!-- аватар НЕ переводим -->
+                <div class="comments__avatar">R</div>
+
+                <div class="comments__meta">
+                  <div class="comments__meta-top">
+                    <span class="comments__name" data-translate="comments-name-8"></span>
+                    <span class="comments__dot">•</span>
+                    <span class="comments__loc" data-translate="comments-location-8"></span>
+                    <span class="comments__badge" data-translate="comments-badge-verified"></span>
+                  </div>
+
+                  <div class="comments__stars">
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20">
+                      <path d="M10 1.3l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L10 15.5 4.4 18.4l1.1-6.2L1 7.8l6.2-.9L10 1.3z" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <h4 class="comments__review-title" data-translate="comments-review-title-8"></h4>
+
+              <div class="comments__body">
+                <p data-translate="comments-review-text-8"></p>
+                <br />
+                <img src="./images/live-photo/live-foto-8.webp" class="live-photo" />
+              </div>
+            </article>
+          </div>
+
+          <div class="comments__more">
+            <button class="comments__more-button" data-translate="comments-more-button"></button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section class="main-order order">
+      <div class="container">
+        <div class="order__wrapper">
+          <div class="order__form" id="form">
+            <div class="order__personal">
+              <p class="order__personal-title" data-translate="order-personal"></p>
+              <div class="order__inputs">
+                <input
+                  class="order__input"
+                  type="text"
+                  name="name"
+                  placeholder="{order-personal-name}"
+                  required
+                  id="cb_name" />
+                <input
+                  class="order__input"
+                  type="text"
+                  name="last"
+                  placeholder="{order-personal-lastname}"
+                  required
+                  id="cb_last" />
+                <!-- <input class="order__input" type="tel" name="phone" placeholder="{order-personal-phone}" required> -->
+                <div class="form__label">
+                  <span class="form__phone-code"></span>
+                  <img src="" alt="" class="form__flag flag-image" />
+                  <input
+                    type="tel"
+                    class="form__inp phone phone-input"
+                    name="phone"
+                    id="cb_phone"
+                    placeholder="{order-phone}"
+                    required />
+                </div>
+                <input
+                  class="order__input"
+                  type="email"
+                  name="email"
+                  placeholder="{order-personal-email}"
+                  required
+                  id="cb_email" />
+              </div>
+            </div>
+            <div class="order__delivery">
+              <p class="order__delivery-title" data-translate="order-delivery"></p>
+              <div class="order__inputs">
+                <input
+                  class="order__input"
+                  type="text"
+                  name="city"
+                  placeholder="{order-delivery-city}"
+                  required
+                  id="cb_city" />
+                <input
+                  class="order__input"
+                  type="text"
+                  name="addr"
+                  placeholder="{order-delivery-addr}"
+                  required
+                  id="cb_address" />
+                <select class="order__input" type="text" name="state" required id="cb_state">
+                  <option value="" disabled selected data-translate="order-delivery-state"></option>
+                  <option value="AL">Alabama</option>
+                  <option value="AK">Alaska</option>
+                  <option value="AZ">Arizona</option>
+                  <option value="AR">Arkansas</option>
+                  <option value="CA">California</option>
+                  <option value="CO">Colorado</option>
+                  <option value="CT">Connecticut</option>
+                  <option value="DE">Delaware</option>
+                  <option value="DC">District of Columbia</option>
+                  <option value="FL">Florida</option>
+                  <option value="GA">Georgia</option>
+                  <option value="HI">Hawaii</option>
+                  <option value="ID">Idaho</option>
+                  <option value="IL">Illinois</option>
+                  <option value="IN">Indiana</option>
+                  <option value="IA">Iowa</option>
+                  <option value="KS">Kansas</option>
+                  <option value="KY">Kentucky</option>
+                  <option value="LA">Louisiana</option>
+                  <option value="ME">Maine</option>
+                  <option value="MD">Maryland</option>
+                  <option value="MA">Massachusetts</option>
+                  <option value="MI">Michigan</option>
+                  <option value="MN">Minnesota</option>
+                  <option value="MS">Mississippi</option>
+                  <option value="MO">Missouri</option>
+                  <option value="MT">Montana</option>
+                  <option value="NE">Nebraska</option>
+                  <option value="NV">Nevada</option>
+                  <option value="NH">New Hampshire</option>
+                  <option value="NJ">New Jersey</option>
+                  <option value="NM">New Mexico</option>
+                  <option value="NY">New York</option>
+                  <option value="NC">North Carolina</option>
+                  <option value="ND">North Dakota</option>
+                  <option value="OH">Ohio</option>
+                  <option value="OK">Oklahoma</option>
+                  <option value="OR">Oregon</option>
+                  <option value="PA">Pennsylvania</option>
+                  <option value="RI">Rhode Island</option>
+                  <option value="SC">South Carolina</option>
+                  <option value="SD">South Dakota</option>
+                  <option value="TN">Tennessee</option>
+                  <option value="TX">Texas</option>
+                  <option value="UT">Utah</option>
+                  <option value="VT">Vermont</option>
+                  <option value="VA">Virginia</option>
+                  <option value="WA">Washington</option>
+                  <option value="WV">West Virginia</option>
+                  <option value="WI">Wisconsin</option>
+                  <option value="WY">Wyoming</option>
+                </select>
+                <input
+                  class="order__input"
+                  type="text"
+                  name="index"
+                  placeholder="{order-delivery-index}"
+                  required
+                  id="cb_index"
+                  minlength="4"
+                  maxlength="12" />
+              </div>
+            </div>
+            <div class="order__privacy">
+              <input type="checkbox" id="privacy-policy-checkbox" checked required />
+              <label for="privacy-policy-checkbox" data-translate="order-privacy-policy"></label>
+            </div>
+            <a class="order__submit" href="<?= $url; ?>" id="submit-button" data-translate="order-submit-btn"></a>
+          </div>
+          <div class="order__info">
+            <p class="order__info-title" data-translate="order-detail"></p>
+            <div class="order__price">
+              <div class="order__price-new" data-translate="new-price"></div>
+              <div class="order__price-old" data-translate="old-price"></div>
+            </div>
+            <div class="order__info-row">
+              <img src="./images/product.webp" alt="" class="order__product-image" />
+              <div class="order__product-name-box">
+                <p class="order__product-name" data-translate="order-detail-product"></p>
+                <p class="order__product-color">Color: Black</p>
+              </div>
+            </div>
+            <div class="order__sum">
+              <div class="order__sum-item">
+                <p data-translate="order-sum-item"></p>
+                <p data-translate="new-price"></p>
+              </div>
+              <div class="order__sum-delivery">
+                <p data-translate="order-sum-delivery"></p>
+                <p data-translate="delivery-price"></p>
+              </div>
+              <div class="order__sum-total">
+                <p data-translate="order-sum-total"></p>
+                <p data-translate="total-price"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <aside class="cart">
+      <div class="cart__header">
+        <div class="cart__title">
+          <div class="cart__title-box">
+            <span class="cart__title-icon">
+              <svg
+                class="icon icon--lock"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true">
+                <path
+                  d="M7 10V8a5 5 0 0110 0v2"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <rect
+                  x="5"
+                  y="10"
+                  width="14"
+                  height="10"
+                  rx="2"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="cart__title-text" data-translate="cart-title-text"></span>
+          </div>
+
+          <span class="cart__close">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+              focusable="false"
+              class="icon icon-close"
+              fill="none"
+              viewBox="0 0 18 17">
+              <path
+                d="M.865 15.978a.5.5 0 00.707.707l7.433-7.431 7.579 7.282a.501.501 0 00.846-.37.5.5 0 00-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 10-.707-.708L8.991 7.853 1.413.573a.5.5 0 10-.693.72l7.563 7.268-7.418 7.417z"
+                fill="currentColor"></path>
+            </svg>
+          </span>
+        </div>
+
+        <button class="cart__close" type="button" aria-label="Close cart"></button>
+      </div>
+
+      <!-- success / info banner -->
+      <div class="cart__notice">
+        <span class="cart__notice-icon">
+          <svg
+            class="icon icon--check"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <path
+              d="M5 13l4 4L19 7"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="cart__notice-text" data-translate="cart-notice-text"></span>
+      </div>
+
+      <!-- products -->
+      <div class="cart__products">
+        <div class="cart__products-heading">
+          <span data-translate="cart-products-heading-product"></span>
+          <span data-translate="cart-products-heading-total"></span>
+        </div>
+
+        <div class="cart-item">
+          <div class="cart-item__image">
+            <img src="images/options/option-1.webp" alt="Heritage – Classic Shoulder Satchel" />
+          </div>
+
+          <div class="cart-item__content">
+            <div class="cart-item__top">
+              <h3 class="cart-item__title" data-translate="cart-item-title"></h3>
+
+              <!-- <button class="cart-item__remove" type="button" aria-label="Remove product"></button> -->
+            </div>
+
+            <div class="cart-item__meta">
+              <div class="cart-item__price">
+                <span data-translate="old-price"></span>
+                <span data-translate="new-price"></span>
+              </div>
+
+              <div class="cart-item__color">
+                <span data-translate="cart-item-color-label"></span>
+                <span class="cart-item__color-value">Black</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cart-item__price" data-translate="new-price"></div>
+        </div>
+      </div>
+
+      <!-- subtotal -->
+      <div class="cart__summary">
+        <div class="cart__subtotal">
+          <span class="cart__subtotal-label" data-translate="cart-subtotal-label"></span>
+          <span class="cart__subtotal-value" data-translate="new-price"></span>
+        </div>
+
+        <div class="cart__info">
+          <p class="cart__info-text" data-translate="cart-info-text"></p>
+        </div>
+      </div>
+
+      <!-- checkout -->
+      <div class="cart__footer">
+        <button class="cart__checkout" type="button">
+          <span>
+            <svg
+              class="icon icon--lock-white"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path
+                d="M7 10V8a5 5 0 0110 0v2"
+                stroke="#ffffff"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round" />
+              <rect
+                x="5"
+                y="10"
+                width="14"
+                height="10"
+                rx="2"
+                stroke="#ffffff"
+                stroke-width="2"
+                stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span data-translate="cart-checkout-button"></span>
+        </button>
+
+        <div class="cart__payments">
+          <img src="images/master.svg" alt="" />
+          <img src="images/visa.svg" alt="" />
+        </div>
+      </div>
+    </aside>
+    <div class="cart__overlay"></div>
+    <footer class="footer">
+      <div class="footer__wrapper container">
+        <div class="footer__pay-info">
+          <img src="images/master.svg" alt="" />
+          <img src="images/visa.svg" alt="" />
+        </div>
+        <p class="footer__text">
+          ©
+          <script>
+            document.write(new Date().getFullYear());
+          </script>
+          <span data-translate="footer-text"></span>
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const brandName = encodeURIComponent("Beats");
+        const form = document.getElementById("myForm");
+
+        // Обработчик события submit для формы
+        if (form) {
+          form.addEventListener("submit", (event) => {
+            // Предотвращаем стандартное поведение формы, чтобы сначала выполнить наш скрипт
+            event.preventDefault();
+
+            // Находим изображение товара
+            const orderItemImage = document.querySelector(".img_gift");
+            let imagePathVal = "";
+
+            if (orderItemImage) {
+              imagePathVal = orderItemImage.src;
+              console.log(`imagePathVal -> ${imagePathVal}`);
+            } else {
+              console.log("Order item image not found.");
+            }
+
+            const hiddenInput1 = document.createElement("input");
+            hiddenInput1.type = "hidden";
+            hiddenInput1.name = "imagePath";
+            hiddenInput1.value = imagePathVal;
+
+            const hiddenInput2 = document.createElement("input");
+            hiddenInput2.type = "hidden";
+            hiddenInput2.name = "brandName";
+            hiddenInput2.value = brandName;
+
+            form.appendChild(hiddenInput1);
+            form.appendChild(hiddenInput2);
+
+            console.log("Hidden inputs added to the form.");
+
+            form.submit();
+          });
+        } else {
+          console.log("Form not found.");
+        }
+      });
+    </script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const checkboxes = document.querySelectorAll('input[name="durex_product"]');
+        const hiddenInput = document.querySelector('input[name="productimg"]');
+        const hiddenInputTitle = document.querySelector('input[name="title"]');
+
+        function updateHiddenInput() {
+          const selectedCheckbox = document.querySelector('input[name="durex_product"]:checked');
+
+          if (selectedCheckbox) {
+            const selectedValue = selectedCheckbox.value;
+            const prefixProductImg =
+              "<?= $title ?> + " + selectedValue + "___<?= 'https://' . $_SERVER['HTTP_HOST'] . $urlProduct ?>";
+            const prefixTitle = "<?= $title ?> + " + selectedValue;
+
+            hiddenInputTitle.value = prefixTitle;
+            hiddenInput.value = prefixProductImg;
+          }
+        }
+
+        checkboxes.forEach((checkbox) => {
+          checkbox.addEventListener("change", updateHiddenInput);
+        });
+
+        updateHiddenInput();
+      });
+
+      // После загрузки DOM (например, в обработчике DOMContentLoaded или load)
+      document.addEventListener("DOMContentLoaded", function () {
+        const flagImages = document.querySelectorAll(".flag-image");
+        flagImages.forEach((img) => {
+          // Формируем путь на основе window.countryCode (например, "fr")
+          img.src = "./flags/" + window.countryCode + ".png";
+        });
+      });
+    </script>
+    <script src="custom/loadTranslation.js"></script>
+    <style>
+      .error {
+        border: 1px solid red !important;
+      }
+
+      select#cb_state {
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        background-color: #fff;
+        display: block;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 14 8'%3E%3Cpath fill='%23000' d='M.646.646a.5.5 0 01.708 0L7 6.293 12.646.646a.5.5 0 01.708.708L7 7.707.646 1.354a.5.5 0 010-.708z'/%3E%3C/svg%3E");
+        background-size: 13px;
+        background-position: right 10px center;
+        background-repeat: no-repeat;
+        padding-right: 30px;
+      }
+    </style>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const form = document.getElementById("form");
+        const submitButton = document.getElementById("submit-button");
+
+        if (!submitButton || !form) return; // Защита от ошибок
+
+        // Вспомогательная функция для получения значения элемента
+        function getElementValue(id) {
+          const el = document.getElementById(id);
+          return el ? el.value.trim() : "";
+        }
+
+        // Универсальная функция очистки ошибки
+        function clearError(selector) {
+          const el = document.querySelector(selector);
+          if (el) el.classList.remove("error");
+        }
+
+        // Добавляем "живую" очистку ошибок для всех required input'ов
+        document.querySelectorAll("#form input[required]").forEach((el) => {
+          el.addEventListener("input", () => {
+            if (el.value.trim()) {
+              el.classList.remove("error");
+            }
+          });
+        });
+
+        // Проверяем наличие селекта и добавляем обработчик
+        const stateSelect = document.getElementById("cb_state");
+        if (stateSelect) {
+          stateSelect.addEventListener("change", () => {
+            if (stateSelect.value) {
+              stateSelect.classList.remove("error");
+            }
+          });
+        }
+
+        // Обработчик отправки
+        submitButton.addEventListener("click", function (e) {
+          e.preventDefault();
+          let isValid = true;
+
+          // Валидация required input'ов
+          document.querySelectorAll("#form input[required]").forEach((el) => {
+            if (!el.value.trim()) {
+              el.classList.add("error");
+              isValid = false;
+            } else {
+              el.classList.remove("error");
+            }
+          });
+
+          // Валидация селекта, если он есть
+          if (stateSelect) {
+            if (!stateSelect.value.trim()) {
+              stateSelect.classList.add("error");
+              isValid = false;
+            } else {
+              stateSelect.classList.remove("error");
+            }
+          }
+
+          if (!isValid) return;
+
+          // Формируем URL с параметрами
+          let url = this.getAttribute("href") || "";
+          const separator = url.includes("?") ? "&" : "?";
+
+          const params = new URLSearchParams({
+            cb_name: getElementValue("cb_name"),
+            cb_last: getElementValue("cb_last"),
+            cb_index: getElementValue("cb_index"),
+            cb_city: getElementValue("cb_city"),
+            cb_state: stateSelect ? stateSelect.value : "",
+            cb_address: getElementValue("cb_address"),
+            cb_phone: getElementValue("cb_phone"),
+            cb_email: getElementValue("cb_email"),
+            cb_img: getElementValue("cb_img") || "",
+            cb_text: getElementValue("cb_text") || "",
+          });
+
+          const finalUrl = url + separator + params.toString();
+          window.location.href = finalUrl;
+        });
+      });
+    </script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/options1.js"></script>
+    <script src="js/comments.js"></script>
+    <script src="js/cart1.js"></script>
+    <script src="js/back-to-home.js"></script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+.product-problem {
+  background-color: var(--color-bg-primary);
+  margin-bottom: 30px;
+}
+.product-problem__wrapper {
+  max-width: 780px;
+  text-align: center;
+  padding: 30px 30px;
+  color: var(--color-text-primary);
+}
+.container {
+}
+.product-problem__title {
+  font-size: clamp(30px, 5vw, 40px);
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+.product-problem__text {
+  color: var(--color-text-muted);
+  line-height: 150%;
+  margin-bottom: 30px;
+}
+.product-problem__solution {
+  line-height: 150%;
+  color: var(--color-text-muted);
+}
